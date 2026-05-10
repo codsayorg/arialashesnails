@@ -2,23 +2,74 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#f7f1ea" />
+<link rel="canonical" href="https://arialashesnails.com/" />
+<meta name="geo.region" content="US-TX" />
+<meta name="geo.placename" content="San Antonio" />
+<meta name="geo.position" content="29.6018;-98.4596" />
+<meta name="ICBM" content="29.6018, -98.4596" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Aria Lashes &amp; Nails" />
+<meta property="og:title" content="Aria Lashes &amp; Nails — San Antonio, TX" />
+<meta property="og:description" content="San Antonio salon for eyelash extensions, refills, manicures, pedicures, nail enhancements, and waxing. Walk-ins welcome." />
+<meta property="og:url" content="https://arialashesnails.com/" />
+<meta property="og:image" content="https://arialashesnails.com/assets/logo-512.webp" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Aria Lashes &amp; Nails — San Antonio, TX" />
+<meta name="twitter:description" content="San Antonio salon for eyelash extensions, refills, manicures, pedicures, nail enhancements, and waxing." />
+<meta name="twitter:image" content="https://arialashesnails.com/assets/logo-512.webp" />
 <title>Aria Lashes &amp; Nails — San Antonio, TX</title>
+<meta name="description" content="Aria Lashes &amp; Nails — San Antonio salon for eyelash extensions, refills, manicures, pedicures, nail enhancements, and waxing. Walk-ins welcome." />
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-<link rel="apple-touch-icon" href="assets/favicon.svg" />
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GJBX5DQES6"></script>
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+<!-- Google tag (gtag.js) — deferred until first interaction -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-GJBX5DQES6');
+  (function(){
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-GJBX5DQES6');
+    var loaded = false;
+    function load(){
+      if (loaded) return; loaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-GJBX5DQES6';
+      document.head.appendChild(s);
+      removeListeners();
+    }
+    var events = ['scroll','pointerdown','keydown','touchstart'];
+    function removeListeners(){ events.forEach(function(e){ window.removeEventListener(e, load, {passive:true}); }); }
+    events.forEach(function(e){ window.addEventListener(e, load, {passive:true, once:true}); });
+    setTimeout(load, 8000);
+  })();
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Allura&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-500-600.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/manrope-var.woff2" crossorigin />
 <style>
+  @font-face {
+    font-family: 'Allura';
+    font-style: normal; font-weight: 400; font-display: swap;
+    src: url('assets/fonts/allura-400.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Cormorant Garamond';
+    font-style: italic; font-weight: 400; font-display: swap;
+    src: url('assets/fonts/cormorant-italic-400.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Cormorant Garamond';
+    font-style: normal; font-weight: 500 600; font-display: swap;
+    src: url('assets/fonts/cormorant-500-600.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Manrope';
+    font-style: normal; font-weight: 400 700; font-display: swap;
+    src: url('assets/fonts/manrope-var.woff2') format('woff2');
+  }
   :root {
     --ink: #2b1d14;
     --ink-soft: #4a3a2e;
@@ -35,6 +86,14 @@
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
+  .skip-link {
+    position: absolute; left: -9999px; top: 0;
+    background: var(--ink); color: var(--cream);
+    padding: 12px 18px; z-index: 200;
+    text-decoration: none; font-size: 14px; font-weight: 600;
+    border-radius: 4px;
+  }
+  .skip-link:focus { left: 12px; top: 12px; outline: 2px solid var(--gold); }
   body {
     font-family: "Manrope", system-ui, sans-serif;
     color: var(--ink);
@@ -114,12 +173,12 @@
   }
   .eyebrow {
     font-size: 11px; letter-spacing: 0.45em; text-transform: uppercase;
-    color: var(--copper); font-weight: 600;
+    color: var(--copper-deep); font-weight: 600;
     display: flex; align-items: center; gap: 14px;
     margin-bottom: 28px;
   }
   .eyebrow::before, .eyebrow::after {
-    content: ""; height: 1px; flex: 0 0 36px; background: var(--copper); opacity: 0.5;
+    content: ""; height: 1px; flex: 0 0 36px; background: var(--copper-deep); opacity: 0.5;
   }
   .eyebrow::after { flex: 1; max-width: 80px; }
   .hero h1 {
@@ -718,7 +777,7 @@
     border-top: 1px solid rgba(111,67,33,0.25);
     padding: 22px 0;
   }
-  .policy-block h4 {
+  .policy-block h3 {
     font-family: "Manrope", sans-serif;
     font-size: 11.5px; letter-spacing: 0.28em; text-transform: uppercase;
     margin: 0 0 12px; color: var(--copper-deep); font-weight: 700;
@@ -873,7 +932,7 @@
     font-size: 16px; color: rgba(247,241,234,0.75);
     max-width: 320px;
   }
-  footer h5 {
+  footer h3 {
     font-family: "Manrope", sans-serif;
     font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
     color: var(--rose); margin: 0 0 18px; font-weight: 700;
@@ -1238,9 +1297,137 @@
     .float-slow, .float-mid, .float-fast, .hero-card, .blink, .sparkle, .drip { animation: none !important; }
     .hero h1 .word > span { transform: none; animation: none; }
   }
+
+  /* ---------- Floating action bubbles (call + chat) ---------- */
+  .fab-stack {
+    position: fixed;
+    right: calc(20px + env(safe-area-inset-right));
+    bottom: calc(20px + env(safe-area-inset-bottom));
+    z-index: 90;
+    display: flex; flex-direction: column; align-items: flex-end; gap: 14px;
+  }
+  .fab {
+    position: relative;
+    width: 60px; height: 60px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .fab:hover, .fab:focus-visible {
+    transform: translateY(-2px) scale(1.05);
+    outline: none;
+  }
+  .fab:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+  .fab svg { width: 28px; height: 28px; display: block; }
+  .fab .fab-tip {
+    position: absolute; right: 72px; top: 50%; transform: translateY(-50%);
+    background: var(--ink); color: var(--cream);
+    font-family: "Manrope", sans-serif;
+    font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+    padding: 8px 14px; border-radius: 999px; white-space: nowrap;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .fab:hover .fab-tip,
+  .fab:focus-visible .fab-tip { opacity: 1; transform: translateY(-50%) translateX(-4px); }
+
+  .fab-call {
+    background: linear-gradient(135deg, #2b1d14 0%, #6f4321 100%);
+    color: var(--cream);
+    box-shadow: 0 8px 24px rgba(43, 29, 20, 0.4), 0 2px 6px rgba(0,0,0,0.18);
+    border: 1px solid rgba(184, 138, 91, 0.4);
+  }
+  .fab-call:hover, .fab-call:focus-visible {
+    box-shadow: 0 12px 32px rgba(43, 29, 20, 0.5), 0 2px 8px rgba(0,0,0,0.22);
+  }
+
+  .fab-chat {
+    background: linear-gradient(135deg, #00B2FF 0%, #006AFF 100%);
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(0, 106, 255, 0.35), 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .fab-chat:hover, .fab-chat:focus-visible {
+    box-shadow: 0 12px 32px rgba(0, 106, 255, 0.45), 0 2px 8px rgba(0,0,0,0.18);
+  }
+  .fab-chat svg { width: 32px; height: 32px; }
+  .fab-chat::after {
+    content: ""; position: absolute; inset: 0; border-radius: 50%;
+    box-shadow: 0 0 0 0 rgba(0, 132, 255, 0.55);
+    animation: fab-pulse 2.4s ease-out infinite;
+  }
+  @keyframes fab-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(0, 132, 255, 0.5); }
+    70% { box-shadow: 0 0 0 18px rgba(0, 132, 255, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(0, 132, 255, 0); }
+  }
+
+  @media (max-width: 640px) {
+    .fab-stack { gap: 12px; }
+    .fab { width: 54px; height: 54px; }
+    .fab svg { width: 26px; height: 26px; }
+    .fab-chat svg { width: 28px; height: 28px; }
+    .fab .fab-tip { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fab-chat::after { animation: none; }
+    .fab:hover, .fab:focus-visible { transform: none; }
+  }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Aria Lashes & Nails",
+  "image": "https://arialashesnails.com/assets/logo-512.webp",
+  "logo": "https://arialashesnails.com/assets/logo-512.webp",
+  "url": "https://arialashesnails.com/",
+  "telephone": "+12109571919",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "23503 Hardy Oak, Suite #103",
+    "addressLocality": "San Antonio",
+    "addressRegion": "TX",
+    "postalCode": "78258",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 29.6018,
+    "longitude": -98.4596
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "09:30",
+      "closes": "19:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "10:30",
+      "closes": "17:30"
+    }
+  ],
+  "sameAs": ["https://www.facebook.com/ARIALASHESNAILS"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      {"@type": "OfferCatalog", "name": "Eyelashes & Brows"},
+      {"@type": "OfferCatalog", "name": "Pedicures"},
+      {"@type": "OfferCatalog", "name": "Nail Enhancements"},
+      {"@type": "OfferCatalog", "name": "Manicures"},
+      {"@type": "OfferCatalog", "name": "Waxing & Tinting"},
+      {"@type": "OfferCatalog", "name": "Kid's Services"}
+    ]
+  }
+}
+</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- ========== NAV ========== -->
 <nav class="nav">
@@ -1251,7 +1438,7 @@
       <a class="link" href="#lashes">Lashes</a>
     </div>
     <a href="#top" aria-label="Aria Lashes & Nails">
-      <img class="nav-logo" src="assets/logo.webp" alt="Aria Lashes and Nails" />
+      <img class="nav-logo" src="assets/logo-96.webp" width="46" height="46" alt="Aria Lashes and Nails" />
     </a>
     <div class="nav-right">
       <a class="link" href="#policy">Policy</a>
@@ -1353,11 +1540,13 @@
       </svg>
     </div>
     <div class="hero-card">
-      <img src="assets/logo.webp" alt="Aria Lashes &amp; Nails logo" />
+      <img src="assets/logo-512.webp" width="512" height="512" fetchpriority="high" alt="Aria Lashes &amp; Nails logo" />
       <div class="hero-card-tag">Professional Lashes &amp; Nails Care · Ladies &amp; Gentlemen</div>
     </div>
   </div>
 </header>
+
+<main id="main" tabindex="-1">
 
 <!-- ========== STRIP ========== -->
 <div class="strip" aria-hidden="true">
@@ -1441,34 +1630,34 @@
   <p class="tabs-hint">Tap a category to see prices</p>
   <div class="tabs" role="tablist">
     <span class="tab-indicator" aria-hidden="true"></span>
-    <button class="tab active" data-tab="lashes">
+    <button class="tab active" data-tab="lashes" id="tab-lashes" role="tab" aria-selected="true" aria-controls="panel-lashes">
       <span class="t-body"><span class="t-name">Eyelashes &amp; Brows</span><span class="t-from">from $30</span></span>
       <span class="t-arrow" aria-hidden="true">›</span>
     </button>
-    <button class="tab" data-tab="pedi">
+    <button class="tab" data-tab="pedi" id="tab-pedi" role="tab" aria-selected="false" aria-controls="panel-pedi">
       <span class="t-body"><span class="t-name">Pedicures</span><span class="t-from">from $38</span></span>
       <span class="t-arrow" aria-hidden="true">›</span>
     </button>
-    <button class="tab" data-tab="nails">
+    <button class="tab" data-tab="nails" id="tab-nails" role="tab" aria-selected="false" aria-controls="panel-nails">
       <span class="t-body"><span class="t-name">Nail Enhancements</span><span class="t-from">from $45</span></span>
       <span class="t-arrow" aria-hidden="true">›</span>
     </button>
-    <button class="tab" data-tab="mani">
+    <button class="tab" data-tab="mani" id="tab-mani" role="tab" aria-selected="false" aria-controls="panel-mani">
       <span class="t-body"><span class="t-name">Manicures</span><span class="t-from">from $25</span></span>
       <span class="t-arrow" aria-hidden="true">›</span>
     </button>
-    <button class="tab" data-tab="wax">
+    <button class="tab" data-tab="wax" id="tab-wax" role="tab" aria-selected="false" aria-controls="panel-wax">
       <span class="t-body"><span class="t-name">Waxing &amp; Tinting</span><span class="t-from">from $10</span></span>
       <span class="t-arrow" aria-hidden="true">›</span>
     </button>
-    <button class="tab" data-tab="kids">
+    <button class="tab" data-tab="kids" id="tab-kids" role="tab" aria-selected="false" aria-controls="panel-kids">
       <span class="t-body"><span class="t-name">Kid's Services</span><span class="t-from">from $15</span></span>
       <span class="t-arrow" aria-hidden="true">›</span>
     </button>
   </div>
 
   <!-- PEDICURES -->
-  <div class="service-panel" id="panel-pedi">
+  <div class="service-panel" id="panel-pedi" role="tabpanel" aria-labelledby="tab-pedi" tabindex="0">
     <div class="svc-grid">
       <div class="svc-card">
         <div class="svc-num">01</div>
@@ -1581,7 +1770,7 @@
   </div>
 
   <!-- LASHES -->
-  <div class="service-panel active" id="panel-lashes">
+  <div class="service-panel active" id="panel-lashes" role="tabpanel" aria-labelledby="tab-lashes" tabindex="0">
     <div id="lashes" style="height:0;"></div>
     <h3 style="text-align:center; margin: 0 0 8px; font-size: 28px; color: var(--copper-deep);">
       <span class="script" style="font-size: 56px; color: var(--copper); display:block; line-height:0.8;">Eyelash Extensions</span>
@@ -1637,7 +1826,7 @@
   </div>
 
   <!-- NAIL ENHANCEMENTS -->
-  <div class="service-panel" id="panel-nails">
+  <div class="service-panel" id="panel-nails" role="tabpanel" aria-labelledby="tab-nails" tabindex="0">
     <h3 style="text-align:center; margin: 0 0 32px;">
       <span class="script" style="font-size: 56px; color: var(--copper); display:block; line-height:0.8;">Nail Enhancements</span>
     </h3>
@@ -1679,7 +1868,7 @@
   </div>
 
   <!-- MANICURES -->
-  <div class="service-panel" id="panel-mani">
+  <div class="service-panel" id="panel-mani" role="tabpanel" aria-labelledby="tab-mani" tabindex="0">
     <div class="svc-grid" style="grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); max-width: 800px; margin: 0 auto;">
       <div class="svc-card">
         <div class="svc-num">M01</div>
@@ -1698,7 +1887,7 @@
   </div>
 
   <!-- WAXING -->
-  <div class="service-panel" id="panel-wax">
+  <div class="service-panel" id="panel-wax" role="tabpanel" aria-labelledby="tab-wax" tabindex="0">
     <div class="list-grid">
       <div class="row"><div class="name">Eyebrows</div><div class="dots"></div><div class="price">$12</div></div>
       <div class="row"><div class="name">Upper lip</div><div class="dots"></div><div class="price">$10</div></div>
@@ -1721,7 +1910,7 @@
   </div>
 
   <!-- KIDS -->
-  <div class="service-panel" id="panel-kids">
+  <div class="service-panel" id="panel-kids" role="tabpanel" aria-labelledby="tab-kids" tabindex="0">
     <div class="svc-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); max-width: 1080px; margin: 0 auto;">
       <div class="svc-card">
         <div class="svc-num">K01</div>
@@ -1787,14 +1976,14 @@
       <p class="lede">A short read so your refills are easy and your lashes stay full.</p>
 
       <div class="policy-block">
-        <h4>Refill Timing</h4>
+        <h3>Refill Timing</h3>
         <ul>
           <li>Refills are recommended every 2–3 weeks.</li>
           <li>After 4 weeks, a Full Set may be required instead of a refill.</li>
         </ul>
       </div>
       <div class="policy-block">
-        <h4>Refill Guidelines</h4>
+        <h3>Refill Guidelines</h3>
         <ul>
           <li>Refills are designed to maintain your existing lash set.</li>
           <li>At least 40–50% of lashes must remain to qualify.</li>
@@ -1802,7 +1991,7 @@
         </ul>
       </div>
       <div class="policy-block">
-        <h4>Foreign Fill (other salon work)</h4>
+        <h3>Foreign Fill (other salon work)</h3>
         <ul>
           <li>If your lashes were done elsewhere, please book a Foreign Fill.</li>
           <li>Additional fees may apply ($20–$30) depending on condition.</li>
@@ -1810,7 +1999,7 @@
         </ul>
       </div>
       <div class="policy-block">
-        <h4>Important Notes</h4>
+        <h3>Important Notes</h3>
         <ul>
           <li>Fewer than 25 lashes per eye → Full Set required.</li>
           <li>Excessive fallout, poor retention, or grown-out lashes may require a Full Set.</li>
@@ -1893,25 +2082,27 @@
   </div>
 </section>
 
+</main>
+
 <!-- ========== FOOTER ========== -->
 <footer>
   <div class="foot-grid">
     <div class="foot-brand">
-      <img src="assets/logo.webp" alt="Aria Lashes and Nails" />
+      <img src="assets/logo-256.webp" width="140" height="140" loading="lazy" alt="Aria Lashes and Nails" />
       <p>Professional lashes &amp; nails care for ladies and gentlemen. Appointments or walk-ins welcome.</p>
     </div>
     <div>
-      <h5>Visit us</h5>
+      <h3>Visit us</h3>
       <p>23503 Hardy Oak<br/>Suite #103<br/>San Antonio, TX 78258</p>
       <p style="margin-top: 12px;"><a href="https://maps.google.com/?q=23503+Hardy+Oak+%23103,+San+Antonio,+TX+78258" target="_blank" rel="noopener">Get directions →</a></p>
     </div>
     <div class="foot-hours">
-      <h5>Business hours</h5>
+      <h3>Business hours</h3>
       <div class="row"><span class="day">Mon — Sat</span><span class="time">9:30 am – 7:30 pm</span></div>
       <div class="row"><span class="day">Sunday</span><span class="time">10:30 am – 5:30 pm</span></div>
     </div>
     <div>
-      <h5>Stay in touch</h5>
+      <h3>Stay in touch</h3>
       <p><a href="tel:+12109571919">(210) 957-1919</a></p>
       <p><a href="https://www.facebook.com/ARIALASHESNAILS" target="_blank" rel="noopener">facebook · ARIALASHESNAILS</a></p>
       <p style="margin-top: 14px; font-family: 'Cormorant Garamond'; font-style: italic; color: var(--rose);">Gift certificates available</p>
@@ -1921,7 +2112,7 @@
     <span>© 2026 Aria Lashes &amp; Nails · San Antonio</span>
     <div class="social">
       <a href="https://www.facebook.com/ARIALASHESNAILS" target="_blank" rel="noopener">Facebook</a>
-      <a href="tel:+12109571919">Call</a>
+      <a href="tel:+12109571919" aria-label="Call (210) 957-1919">Call</a>
     </div>
   </div>
 </footer>
@@ -1964,13 +2155,22 @@
     indicator.style.transform = `translate(${tRect.left - cRect.left}px, ${tRect.top - cRect.top}px)`;
   }
 
-  tabs.forEach(t => t.addEventListener('click', () => {
-    tabs.forEach(x => x.classList.remove('active'));
+  // Roving tabindex: only active tab is in tab order
+  tabs.forEach(t => t.tabIndex = t.classList.contains('active') ? 0 : -1);
+
+  function activateTab(t, focus) {
+    tabs.forEach(x => { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); x.tabIndex = -1; });
     panels.forEach(x => x.classList.remove('active'));
     t.classList.add('active');
+    t.setAttribute('aria-selected', 'true');
+    t.tabIndex = 0;
     document.getElementById('panel-' + t.dataset.tab).classList.add('active');
     requestAnimationFrame(() => moveIndicator(t));
+    if (focus) t.focus();
+  }
 
+  tabs.forEach(t => t.addEventListener('click', () => {
+    activateTab(t, false);
     // On mobile, scroll the tapped tab just below the sticky nav
     if (isMobile()) {
       requestAnimationFrame(() => {
@@ -1980,6 +2180,18 @@
       });
     }
   }));
+
+  tabsContainer.addEventListener('keydown', e => {
+    const list = Array.from(tabs);
+    const idx = list.indexOf(document.activeElement);
+    if (idx < 0) return;
+    let next = -1;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (idx + 1) % list.length;
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (idx - 1 + list.length) % list.length;
+    else if (e.key === 'Home') next = 0;
+    else if (e.key === 'End') next = list.length - 1;
+    if (next >= 0) { e.preventDefault(); activateTab(list[next], true); }
+  });
 
   // Init + responsive
   const initLayout = () => { reflowPanels(); moveIndicator(document.querySelector('.tab.active')); };
@@ -2140,6 +2352,21 @@
     else if (e.key === 'ArrowRight') show(lbIndex + 1);
   });
 </script>
+
+<div class="fab-stack">
+  <a class="fab fab-call" href="tel:+12109571919" aria-label="Call (210) 957-1919">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M19.23 15.26l-2.54-.29a1.99 1.99 0 0 0-1.64.57l-1.84 1.84a15.045 15.045 0 0 1-6.59-6.59l1.85-1.85c.43-.43.64-1.03.57-1.64L8.79 4.81a2 2 0 0 0-1.99-1.77H5.03c-1.13 0-2.07.94-2 2.07.53 8.54 7.36 15.36 15.89 15.89 1.13.07 2.07-.87 2.07-2v-1.77c.01-1.02-.76-1.88-1.76-1.97z"/>
+    </svg>
+    <span class="fab-tip">Call us</span>
+  </a>
+  <a class="fab fab-chat" href="https://m.me/ARIALASHESNAILS" target="_blank" rel="noopener" aria-label="Chat with us on Messenger">
+    <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M18 2C9.16 2 2 8.62 2 16.8c0 4.66 2.32 8.8 5.95 11.5V34l5.43-2.98c1.45.4 2.99.62 4.62.62 8.84 0 16-6.62 16-14.84S26.84 2 18 2zm1.6 19.97l-4.07-4.34-7.94 4.34 8.74-9.27 4.17 4.34 7.84-4.34-8.74 9.27z"/>
+    </svg>
+    <span class="fab-tip">Chat on Messenger</span>
+  </a>
+</div>
 
 </body>
 </html>

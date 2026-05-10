@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arialashesnails.com/sitemap.xml
