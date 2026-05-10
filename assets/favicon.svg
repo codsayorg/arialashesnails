@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8c9a8"/>
+      <stop offset="55%" stop-color="#c89274"/>
+      <stop offset="100%" stop-color="#a26b3f"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d8bf"/>
+      <stop offset="100%" stop-color="#d6a87f"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#fdf8f2"/>
+  <!-- brow -->
+  <path d="M10 22 Q32 10 56 22" fill="none" stroke="url(#g)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- lid (shimmer) -->
+  <path d="M12 32 Q32 18 54 30 Q44 36 32 36 Q20 36 12 32 Z" fill="url(#lid)"/>
+  <!-- lash line -->
+  <path d="M12 32 Q32 42 54 30" fill="none" stroke="#6f4321" stroke-width="2" stroke-linecap="round"/>
+  <!-- lashes -->
+  <g stroke="#6f4321" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <path d="M16 33 Q15 42 13 48"/>
+    <path d="M21 35 Q21 44 19 51"/>
+    <path d="M27 36 Q28 46 27 53"/>
+    <path d="M33 36 Q34 46 34 53"/>
+    <path d="M39 36 Q41 45 42 52"/>
+    <path d="M45 35 Q47 43 49 49"/>
+    <path d="M50 33 Q53 40 55 45"/>
+  </g>
+  <!-- sparkles -->
+  <g fill="#d6a87f">
+    <circle cx="9" cy="40" r="1.2"/>
+    <circle cx="56" cy="42" r="1.2"/>
+    <circle cx="52" cy="14" r="1"/>
+  </g>
+</svg>
